@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "295834976896",
+    "project_id": "medtime-ebbf2",
+    "storage_bucket": "medtime-ebbf2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:295834976896:android:353cc2486470a8e0839c65",
+        "android_client_info": {
+          "package_name": "com.example.apoteak"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCyco9I2BVdZ1I7uYieo0QTOrcehWJLbB4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
